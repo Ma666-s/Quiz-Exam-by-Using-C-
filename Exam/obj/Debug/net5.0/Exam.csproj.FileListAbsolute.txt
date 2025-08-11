@@ -1,0 +1,15 @@
+D:\Route\backend\C#\Exam in OOP by C#\Exam\obj\Debug\net5.0\Exam.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route\backend\C#\Exam in OOP by C#\Exam\obj\Debug\net5.0\Exam.AssemblyInfoInputs.cache
+D:\Route\backend\C#\Exam in OOP by C#\Exam\obj\Debug\net5.0\Exam.AssemblyInfo.cs
+D:\Route\backend\C#\Exam in OOP by C#\Exam\obj\Debug\net5.0\Exam.csproj.CoreCompileInputs.cache
+D:\Route\backend\C#\Exam in OOP by C#\Exam\bin\Debug\net5.0\Exam.exe
+D:\Route\backend\C#\Exam in OOP by C#\Exam\bin\Debug\net5.0\Exam.deps.json
+D:\Route\backend\C#\Exam in OOP by C#\Exam\bin\Debug\net5.0\Exam.runtimeconfig.json
+D:\Route\backend\C#\Exam in OOP by C#\Exam\bin\Debug\net5.0\Exam.runtimeconfig.dev.json
+D:\Route\backend\C#\Exam in OOP by C#\Exam\bin\Debug\net5.0\Exam.dll
+D:\Route\backend\C#\Exam in OOP by C#\Exam\bin\Debug\net5.0\Exam.pdb
+D:\Route\backend\C#\Exam in OOP by C#\Exam\obj\Debug\net5.0\Exam.dll
+D:\Route\backend\C#\Exam in OOP by C#\Exam\obj\Debug\net5.0\refint\Exam.dll
+D:\Route\backend\C#\Exam in OOP by C#\Exam\obj\Debug\net5.0\Exam.pdb
+D:\Route\backend\C#\Exam in OOP by C#\Exam\obj\Debug\net5.0\Exam.genruntimeconfig.cache
+D:\Route\backend\C#\Exam in OOP by C#\Exam\obj\Debug\net5.0\ref\Exam.dll
